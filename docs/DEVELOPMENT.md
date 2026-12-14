@@ -1,5 +1,7 @@
 # Development Journal · Real-time 3D Experiment
 
+[公開サイト](https://aya-nyanko.github.io/azurea-resort-3d/) · [GitHubリポジトリ](https://github.com/Aya-nyanko/azurea-resort-3d)
+
 ## Brief & References · 企画と参照資料
 
 映像版で作った客室から海岸へ抜ける体験を起点に、同じ世界を連続して移動し、停止中も海や空に変化があるブラウザ体験を研究した。ChatGPTで制作した客室、窓、テラス、プール、海上、昼・夕・夜の建築マスターから、明るい白い布、曲線の庇、浅瀬と遠景の重なりを採用。現在の3Dシーンは昼景で構成する。

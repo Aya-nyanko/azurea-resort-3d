@@ -16,10 +16,10 @@ AZURÉAは、ドバイの海辺に架空の高級リゾートを構想したAya 
 
 ## Status · 制作状況
 
-PHASE 01で経路と操作を検証し、PHASE 02で客室、海岸、植栽、光、反射を改良しました。写真水準の布・植栽・建築表現は開発途上です。公開サイトURLは未発行です。
+PHASE 01で経路と操作を検証し、PHASE 02で客室、海岸、植栽、光、反射を改良しました。写真水準の布・植栽・建築表現は開発途上です。公開サイトはGitHub Pagesで閲覧できます。
 
-**関連作品**　AZURÉA — Cinematic Experience（公開予定）  
-[関連リポジトリ候補をGitHubで探す](https://github.com/Aya-nyanko?tab=repositories&q=azurea-resort-cinematic)
+- [公開サイト](https://aya-nyanko.github.io/azurea-resort-3d/) · [GitHubリポジトリ](https://github.com/Aya-nyanko/azurea-resort-3d)
+- 関連作品 [AZURÉA — Cinematic Experience](https://aya-nyanko.github.io/azurea-resort-cinematic/) · [GitHubリポジトリ](https://github.com/Aya-nyanko/azurea-resort-cinematic)
 
 [TECHNICAL · 技術仕様](docs/TECHNICAL.md) · [DEVELOPMENT · 制作記録](docs/DEVELOPMENT.md)
 

@@ -1,5 +1,7 @@
 # Technical Specification · Real-time 3D Experiment
 
+[公開サイト](https://aya-nyanko.github.io/azurea-resort-3d/) · [GitHubリポジトリ](https://github.com/Aya-nyanko/azurea-resort-3d)
+
 ## Architecture · システム構成
 
 静的なHTML、CSS、JavaScriptに、Three.js 0.180.0、WebGL 2、GLSL、GSAP / ScrollTrigger 3.13.0を組み合わせています。連続した座標空間と、スクロールとは独立した環境の動きを検証するため、カメラ、メッシュ、材質をブラウザで描画します。
