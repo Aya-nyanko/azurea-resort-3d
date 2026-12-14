@@ -1,0 +1,17 @@
+# Local production files
+.DS_Store
+/node_modules/
+/.cache/
+/work/
+/evidence/
+/masters/
+/videos/
+/planning/
+/references/
+/docs/*
+!/docs/TECHNICAL.md
+!/docs/DEVELOPMENT.md
+*.zip
+*.bak
+.env
+.env.*
